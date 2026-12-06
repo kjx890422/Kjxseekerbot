@@ -1,0 +1,3 @@
+# Copy to .dev.vars for `npx wrangler dev` only. Do not commit .dev.vars.
+TELEGRAM_BOT_TOKEN=YOUR_TELEGRAM_BOT_TOKEN
+WEBHOOK_SECRET=YOUR_WEBHOOK_SECRET

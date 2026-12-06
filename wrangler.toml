@@ -1,0 +1,23 @@
+name = "kjx-translator"
+main = "src/index.js"
+compatibility_date = "2026-11-12"
+# Replace with your Cloudflare account ID before deploying.
+account_id = "YOUR_CLOUDFLARE_ACCOUNT_ID"
+workers_dev = true
+# Secrets (set with `wrangler secret put`, never put real values in this file):
+#   TELEGRAM_BOT_TOKEN
+#   WEBHOOK_SECRET
+
+[ai]
+binding = "AI"
+# remote=true is used only by `wrangler dev` so local tests can call Workers AI.
+# Deploy ignores this flag.
+remote = true
+
+# Create a KV namespace for advisor-mode flags and webhook dedup, then paste the IDs:
+#   npx wrangler kv namespace create ADVISOR
+#   npx wrangler kv namespace create ADVISOR --preview
+[[kv_namespaces]]
+binding = "ADVISOR"
+id = "YOUR_KV_NAMESPACE_ID"
+preview_id = "YOUR_KV_PREVIEW_NAMESPACE_ID"

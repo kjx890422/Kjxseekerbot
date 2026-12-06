@@ -1,0 +1,21 @@
+# Dependencies and Wrangler local state
+node_modules/
+.wrangler/
+
+# Secrets and local env (never commit)
+.dev.vars
+.env
+.env.*
+!.env.example
+!.dev.vars.example
+*.toml.bak
+
+# Accidental runtime leftovers (this repo is the Worker, not the old poller)
+bot.lock
+bot.pid
+bot.log
+offset.txt
+heartbeat
+__pycache__/
+*.pyc
+.DS_Store
